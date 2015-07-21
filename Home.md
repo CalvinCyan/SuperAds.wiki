@@ -74,7 +74,7 @@ Include the SDK's jar file to your porject & add the following code in your Mani
     
     
 **Step 3**     
-To integration the SuperAds SDK, simply just with 1 line of code     
+To integration the SuperAds SDK, simply just with 1 line of code in your main activity's onCreate() method    
     
 ```java
 
