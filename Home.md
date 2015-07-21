@@ -9,8 +9,7 @@ The SuperAds SDK is design to show ads outside the app.
 ### Integration    
     
 **Step 1**      
-Before integrating the SDK, contect us to get your **APIKey & UnitID **  
-> To integration the SuperAds SDK, simply just with 1 line of code      
+Before integrating the SDK, contect us to get your **APIKey & UnitID**     
     
  
 **Step 2**   
