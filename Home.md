@@ -34,41 +34,34 @@ Include the SDK's jar file to your porject & add the following code in your Mani
     
 ```xml   
       
-    <service
-            android:name="com.nativedroid.sa.sdk.core.SAService"
-            android:label="SAService"
+        <service
+            android:name="com.hahamobi.sa.sdk.core.SAService"
             android:exported="true"
-            android:persistent="true"
-            android:process=":com.nativedroid.remote"
-            >
+            android:label="SAService"
+            android:persistent="true" >
         </service>
 
-
-        <receiver android:name="com.nativedroid.sa.sdk.core.SAReceiver"
+        <receiver
+            android:name="com.hahamobi.sa.sdk.core.SAReceiver"
             android:enabled="true"
-            android:exported="true"
-            >
+            android:exported="true" >
             <intent-filter>
                 <action android:name="com.nativedroid.sa.sdk.tick" />
-                <action android:name="android.intent.action.DOWNLOAD_COMPLETE"></action>
-                <action android:name="android.intent.action.DOWNLOAD_NOTIFICATION_CLICKED"></action>
-                <action android:name="android.intent.action.USER_PRESENT"></action>
-                <action android:name="android.intent.action.BATTERY_CHANGED"></action>
-                <action android:name="android.intent.action.TIME_TICK"></action>
-                <action android:name="android.intent.action.BOOT_COMPLETED"></action>
-                <action android:name="android.intent.action.QUICKBOOT_POWERON" ></action>
+                <action android:name="android.intent.action.PACKAGE_ADDED" />
+                <action android:name="android.intent.action.USER_PRESENT" />
+                <action android:name="android.intent.action.BATTERY_CHANGED" />
+                <action android:name="android.intent.action.TIME_TICK" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+
+                <data android:scheme="package" />
             </intent-filter>
         </receiver>
 
-        <activity
-            android:name="com.nativedroid.sa.sdk.ad.AdActivity">
+        <activity android:name="com.hahamobi.sa.sdk.ad.AdActivity" >
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
             </intent-filter>
-        </activity>
-
-        <activity
-            android:name="com.nativedroid.sa.sdk.ad.wall.AdWallActivity">
         </activity>
     
 ``` 
@@ -80,9 +73,7 @@ To integration the SuperAds SDK, simply just with 1 line of code in your main ac
 ```java
 
  //Initialization the SDK
- SDK sdk = new SDK();
- sdk.start(this, new int[]{00000, 00000, 00000}, "your APIKey", "your H5Link"); 
- // 00000 is your unitIDs    
+ SDK.start(this, Your AppID, "Your ApiKey");
     
 ```
  
