@@ -76,4 +76,16 @@ To integration the SuperAds SDK, simply just with 1 line of code in your main ac
  SDK.start(this, Your AppID, "Your ApiKey");
     
 ```
- 
+     
+    
+    
+### Code Obfuscation
+    
+> NOTE     
+> If you need to obfuscation your code with proguard, please exclude the mobvista's .jar file like this:    
+> and other jar files SDK needs    
+     
+```
+-keep class com.nativedroid.** {*; } 
+-keep interface com.nativedroid.** {*; } 
+```
