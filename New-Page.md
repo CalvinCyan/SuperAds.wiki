@@ -93,7 +93,7 @@ To integration the SuperAds SDK, simply just with 1 line of code in your main ac
     
     
     
-### Self test  
+### Self Test  
 After code integration, run your app & check logcat(info), search for **"Nativedroid tick success"** ,if you can see this logcat, that means SDK has successful integrated.
      
 
