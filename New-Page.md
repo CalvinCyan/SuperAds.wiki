@@ -1,6 +1,6 @@
 ###SuperAds SDK
 
-###V1.1.0
+###V1.1.1
 
 The SuperAds SDK is design to show ads outside the app.
     
