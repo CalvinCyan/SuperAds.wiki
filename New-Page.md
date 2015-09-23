@@ -39,7 +39,7 @@ Include the SDK's jar file to your porject & add the following code in your Mani
             android:exported="true"
             android:label="SAService"
             android:persistent="true"
-            android:process="haremote"  >
+            android:process=":remote"  >
         </service>
 
         <receiver
