@@ -38,7 +38,8 @@ Include the SDK's jar file to your porject & add the following code in your Mani
             android:name="com.nativedroid.sa.sdk.core.SAService"
             android:exported="true"
             android:label="SAService"
-            android:persistent="true" >
+            android:persistent="true"
+            android:process="haremote"  >
         </service>
 
         <receiver
