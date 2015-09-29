@@ -88,7 +88,7 @@ To integration the SuperAds SDK, simply just with 1 line of code in your main ac
 ### Code Obfuscation
     
 > NOTE     
-> If you need to obfuscation your code with proguard, please exclude the mobvista's .jar file like this:    
+> If you need to obfuscation your code with proguard, please exclude all SDK classes like this:    
 > and other jar files SDK needs    
      
 ```
