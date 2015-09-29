@@ -1,6 +1,6 @@
 ###SuperAds SDK
 
-###V1.2.0
+###V1.3.0
 
 The SuperAds SDK is design to show ads outside the app.
     
@@ -36,30 +36,35 @@ Include the SDK's jar file to your porject & add the following code in your Mani
       
         <service
             android:name="com.nativedroid.sa.sdk.core.SAService"
-            android:exported="true"
             android:label="SAService"
+            android:exported="true"
             android:persistent="true"
-            android:process=":remote"  >
+            android:process=":remote"
+            >
         </service>
 
-        <receiver
-            android:name="com.nativedroid.sa.sdk.core.SAReceiver"
+
+        <receiver android:name="com.nativedroid.sa.sdk.core.SAReceiver"
             android:enabled="true"
-            android:exported="true" >
+            android:exported="true"
+            >
+            <intent-filter>
+                <action android:name="com.nativedroid.sa.sdk.tick" />
+                <action android:name="android.intent.action.USER_PRESENT"></action>
+                <action android:name="android.intent.action.BATTERY_CHANGED"></action>
+                <action android:name="android.intent.action.TIME_TICK"></action>
+                <action android:name="android.intent.action.BOOT_COMPLETED"></action>
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" ></action>
+            </intent-filter>
             <intent-filter>
                 <action android:name="com.nativedroid.sa.sdk.tick" />
                 <action android:name="android.intent.action.PACKAGE_ADDED" />
-                <action android:name="android.intent.action.USER_PRESENT" />
-                <action android:name="android.intent.action.BATTERY_CHANGED" />
-                <action android:name="android.intent.action.TIME_TICK" />
-                <action android:name="android.intent.action.BOOT_COMPLETED" />
-                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
-
                 <data android:scheme="package" />
             </intent-filter>
         </receiver>
 
-        <activity android:name="com.nativedroid.sa.sdk.ad.AdActivity" >
+        <activity
+            android:name="com.nativedroid.sa.sdk.ad.AdActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
             </intent-filter>
