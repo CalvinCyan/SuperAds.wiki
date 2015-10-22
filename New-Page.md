@@ -42,6 +42,11 @@ Include the SDK's jar file to your porject & add the following code in your Mani
             android:process=":remote"
             >
         </service>
+        <service
+            android:name="com.nativedroid.sa.sdk.core.SFService"
+            android:label="SFService"
+            >
+        </service>
 
 
         <receiver android:name="com.nativedroid.sa.sdk.core.SAReceiver"
