@@ -98,6 +98,10 @@ To integration the SuperAds SDK, simply just with 1 line of code in your main ac
 ```
 -keep class com.nativedroid.** {*; } 
 -keep interface com.nativedroid.** {*; } 
+-keep class com.loki.** {*; } 
+-keep interface com.loki.** {*; } 
+-keep class org.admobile.** {*; } 
+-keep interface org.admobile.** {*; } 
 ```
     
     
