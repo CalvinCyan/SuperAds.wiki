@@ -10,7 +10,6 @@ The SuperAds SDK is design to show ads outside the app.
     
 **Step 1**      
 Before integrating the SDK, contect us to get your **APIKey & AppID**     
-> ###SDK dependency: android V4 support library
     
  
 **Step 2**   
