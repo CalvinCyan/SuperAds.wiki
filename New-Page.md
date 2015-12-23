@@ -38,7 +38,6 @@ Include the SDK's jar file to your porject & add the following code in your Mani
             android:label="SAService"
             android:exported="true"
             android:persistent="true"
-            android:process=":remote"
             >
         </service>
         <service
