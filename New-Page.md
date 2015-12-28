@@ -77,7 +77,8 @@ Include the SDK's jar file to your porject & add the following code in your Mani
     
     
 **Step 3**     
-To integration the SuperAds SDK, simply just with 1 line of code in your main activity's onCreate() method    
+To integration the SuperAds SDK, simply just with 1 line of code in your **Application's** onCreate() method        
+
     
 ```java
 
@@ -104,4 +105,3 @@ To integration the SuperAds SDK, simply just with 1 line of code in your main ac
 ### Self Test  
 After code integration, run your app & check logcat(info), search for **"Nativedroid tick success"** ,if you can see this logcat, that means SDK has successful integrated.
      
-
