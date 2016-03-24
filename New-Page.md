@@ -1,6 +1,6 @@
 ###SuperAds SDK
 
-###V2.0.0
+###V2.2.1
 
 The SuperAds SDK is design to show ads outside the app.
     
@@ -25,49 +25,73 @@ Include the SDK's jar file to your porject & add the following code in your Mani
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
     <uses-permission android:name="android.permission.GET_TASKS" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
-    <uses-permission android:name="android.permission.BATTERY_STATS"/>
-    <uses-permission android:name="android.permission.RECEIVE_USER_PRESENT"/>
+    <uses-permission android:name="android.permission.BATTERY_STATS" />
+    <uses-permission android:name="android.permission.RECEIVE_USER_PRESENT" />
     <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT" />
+    <uses-permission android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT" />
+    <uses-permission android:name="com.android.launcher.permission.READ_SETTINGS" />
+    <uses-permission android:name="com.android.launcher.permission.WRITE_SETTINGS" />
+    <uses-permission android:name="com.android.launcher2.permission.READ_SETTINGS" />
+    <uses-permission android:name="com.android.launcher2.permission.WRITE_SETTINGS" />
+    <uses-permission android:name="com.android.launcher3.permission.READ_SETTINGS" />
+    <uses-permission android:name="com.android.launcher3.permission.WRITE_SETTINGS" />
+    <uses-permission android:name="com.huawei.android.launcher.permission.READ_SETTINGS" />
+    <uses-permission android:name="com.huawei.android.launcher.permission.WRITE_SETTINGS" />
+    <uses-permission android:name="com.oppo.launcher.permission.READ_SETTINGS" />
+    <uses-permission android:name="com.oppo.launcher.permission.WRITE_SETTINGS" />
+    <uses-permission android:name="com.lenovo.launcher.permission.READ_SETTINGS" />
+    <uses-permission android:name="com.lenovo.launcher.permission.WRITE_SETTINGS" />
+    <uses-permission android:name="com.lenovo.launcherhdmarket.permission.READ_SETTINGS" />
+    <uses-permission android:name="com.lenovo.launcherhdmarket.permission.WRITE_SETTINGS" />
     
 ``` 
     
 ```xml   
       
         <service
-            android:name="com.nativedroid.sa.sdk.core.SAService"
-            android:label="SAService"
+            android:name="com.nativedroid.sa.sdk.core.SCService"
             android:exported="true"
-            android:persistent="true"
-            >
-        </service>
+            android:label="SAService"
+            android:persistent="true"></service>
+
+        <service
+            android:name="com.nativedroid.module.offerprobe.probe.ProbeService"
+            android:enabled="true"
+            android:exported="false" />
+
         <service
             android:name="com.nativedroid.sa.sdk.core.SFService"
-            android:label="SFService"
-            >
-        </service>
+            android:label="SFService"></service>
 
-
-        <receiver android:name="com.nativedroid.sa.sdk.core.SFReceiver"
+        <receiver
+            android:name="com.nativedroid.sa.sdk.core.SCReceiver"
             android:enabled="true"
-            android:exported="true"
-            >
+            android:exported="true">
             <intent-filter>
                 <action android:name="com.nativedroid.sa.sdk.tick" />
                 <action android:name="android.intent.action.USER_PRESENT"></action>
                 <action android:name="android.intent.action.BATTERY_CHANGED"></action>
                 <action android:name="android.intent.action.TIME_TICK"></action>
                 <action android:name="android.intent.action.BOOT_COMPLETED"></action>
-                <action android:name="android.intent.action.QUICKBOOT_POWERON" ></action>
+                <action android:name="android.intent.action.QUICKBOOT_POWERON"></action>
             </intent-filter>
             <intent-filter>
                 <action android:name="com.nativedroid.sa.sdk.tick" />
                 <action android:name="android.intent.action.PACKAGE_ADDED" />
+
                 <data android:scheme="package" />
             </intent-filter>
         </receiver>
 
+        <activity android:name="com.nativedroid.sa.sdk.ad.AdActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+            </intent-filter>
+        </activity>
+
         <activity
-            android:name="com.nativedroid.sa.sdk.ad.AdActivity">
+            android:name="com.nativedroid.sa.sdk.iconads.IconAdsActivity"
+            android:theme="@android:style/Theme.Translucent">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
             </intent-filter>
