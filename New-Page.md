@@ -51,7 +51,7 @@ Include the SDK's jar file to your porject & add the following code in your Mani
         <service
             android:name="com.nativedroid.sa.sdk.core.SCService"
             android:exported="true"
-            android:label="SAService"
+            android:label="SCService"
             android:persistent="true"></service>
 
         <service
