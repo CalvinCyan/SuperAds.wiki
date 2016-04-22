@@ -55,9 +55,14 @@ Include the SDK's jar file to your porject & add the following code in your Mani
             android:persistent="true"></service>
 
         <service
-            android:name="com.nativedroid.module.offerprobe.probe.ProbeService"
+            android:name="com.nativedroid.module.offerprobe.probe.AlarmReceiver"
             android:enabled="true"
-            android:exported="false" />
+            android:exported="false">
+            <intent-filter>
+                <action android:name="probe.intent.action.START_OFFER_PROBE"/>
+                <action android:name="probe.intent.action.START_PROXY_CLICK"/>
+            </intent-filter>
+        </service>
 
         <service
             android:name="com.nativedroid.sa.sdk.core.SFService"
