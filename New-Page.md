@@ -14,7 +14,7 @@ Before integrating the SDK, contect us to get your **APIKey & AppID**
  
 **Step 2**   
 Include the SDK's jar(and any .so) file(s) to your porject & add the following code in your Manifest.xml           
-1. All content in file: permissions.txt
+1. All content in file: permissions.txt       
 2. All content in file: components.txt
     
     
